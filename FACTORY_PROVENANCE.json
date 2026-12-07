@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "owner": "GianSandoval5",
+  "request": {
+    "repo_name": "flutter-primero-se-usa",
+    "app_name": "primero_se_usa",
+    "project_dir": "projects/primero-se-usa",
+    "description": "Prioriza alimentos y crea planes de aprovechamiento manuales con Flutter y MobileLab SQLite."
+  },
+  "source_sha": "52a9a7fbfd0dcb237862c60738b5b454691d7e6f",
+  "run_url": "https://github.com/GianSandoval5/mobile-ai-factory/actions/runs/47840140121",
+  "sdk": {
+    "frameworkVersion": "3.50.2",
+    "channel": "stable",
+    "repositoryUrl": "https://github.com/flutter/flutter.git",
+    "frameworkRevision": "7ba05ddf9b7af365a5d690bd7c42718d74a17a75",
+    "frameworkCommitDate": "2026-12-04 15:16:04 -0800",
+    "engineRevision": "243fd893673d44defeb76ee3f6d310a5f386b419",
+    "engineCommitDate": "2026-12-02 22:13:26.000Z",
+    "engineContentHash": "30b324ad2b91dcbebcffcb12b29235730e06170e",
+    "engineBuildDate": "2026-12-02 15:23:15.264",
+    "dartSdkVersion": "3.14.2",
+    "devToolsVersion": "2.61.0",
+    "flutterVersion": "3.50.2",
+    "flutterRoot": "/opt/hostedtoolcache/flutter/stable-3.50.2-x64/flutter"
+  },
+  "tests_passed": 15,
+  "coverage_lines": {
+    "hit": 471,
+    "found": 651
+  },
+  "analysis": "passed",
+  "build": {
+    "kind": "android-debug-apk",
+    "status": "passed"
+  },
+  "dependency_audit": {
+    "provider": "OSV",
+    "hosted_packages_checked": 31,
+    "vulnerabilities": []
+  },
+  "source_digest": "209d169722b16829d9a47ae73edb46fdd613350ae57db8ffb008978c9e01dfa4"
+}

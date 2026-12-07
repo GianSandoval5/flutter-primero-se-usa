@@ -1,0 +1,52 @@
+[
+  {
+    "id": "demo-yogurt",
+    "title": "Yogur natural",
+    "storage": "Refrigeradora",
+    "addedAt": "2026-12-07T09:00:00.000Z",
+    "useFirstBy": "2026-12-09T09:00:00.000Z",
+    "portions": 2,
+    "moment": "snack",
+    "status": "available",
+    "notes": "Semilla sintética de demostración.",
+    "createdAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": "demo-spinach",
+    "title": "Espinaca lavada",
+    "storage": "Refrigeradora",
+    "addedAt": "2026-12-07T10:00:00.000Z",
+    "useFirstBy": "2026-12-08T18:00:00.000Z",
+    "portions": 3,
+    "moment": "lunch",
+    "status": "available",
+    "notes": "Fecha orientativa ingresada por la persona; no es una decisión de inocuidad.",
+    "createdAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "id": "demo-rice",
+    "title": "Arroz cocido",
+    "storage": "Refrigeradora",
+    "addedAt": "2026-12-07T12:00:00.000Z",
+    "useFirstBy": "2026-12-08T12:00:00.000Z",
+    "portions": 2,
+    "moment": "lunch",
+    "status": "planned",
+    "notes": "Dato completamente sintético.",
+    "createdAt": "2026-12-07T12:00:00.000Z",
+    "planId": "demo-lunch-plan"
+  },
+  {
+    "id": "demo-vegetables",
+    "title": "Verduras asadas",
+    "storage": "Refrigeradora",
+    "addedAt": "2026-12-07T12:30:00.000Z",
+    "useFirstBy": "2026-12-09T12:00:00.000Z",
+    "portions": 2,
+    "moment": "lunch",
+    "status": "planned",
+    "notes": "Dato completamente sintético.",
+    "createdAt": "2026-12-07T12:30:00.000Z",
+    "planId": "demo-lunch-plan"
+  }
+]

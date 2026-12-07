@@ -1,0 +1,11 @@
+schema_version: 1
+resources:
+  foods:
+    path: /api/foods
+    id: id
+    seed: seeds/foods.json
+  plans:
+    path: /api/plans
+    id: id
+    seed: seeds/plans.json
+

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "demo-lunch-plan",
+    "title": "Almuerzo de aprovechamiento",
+    "date": "2026-12-08T12:00:00.000Z",
+    "moment": "lunch",
+    "foodIds": ["demo-rice", "demo-vegetables"],
+    "status": "draft",
+    "createdAt": "2026-12-07T13:00:00.000Z"
+  }
+]
